@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+
+/AGENTS.md
+/docs/
+/output/
+
+*.log
+*.tmp
+*.bak
+*.zip
+*.MPQ

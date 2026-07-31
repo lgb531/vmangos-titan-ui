@@ -1,0 +1,46 @@
+## Interface: 11200
+## Title: TitanUI
+## Title-zhCN: TitanUI 泰坦现代界面
+## Notes: Titan UI runtime for WoW 1.12.
+## Notes-zhCN: 1.12 客户端现代 UI 基础平台，源码版。
+## Author: local
+## Version: 0.1.0
+## SavedVariables: TTRL_DB, TTRL_CACHE, TTRL_DIAGNOSTICS
+## SavedVariablesPerCharacter: TTRL_PROFILE_BY_CHARACTER, TTRL_LAYOUTS
+
+Core\Titan_Core.lua
+Core\Titan_Profile.lua
+Core\Titan_Style.lua
+Core\Titan_Cache.lua
+Data\Titan_StaticItemPrices.lua
+Data\Titan_StaticDebugIDs.lua
+Data\Titan_StaticData.lua
+Data\Titan_WorldMapOverlayData.lua
+Core\Titan_RPC.lua
+Core\Titan_Compat.lua
+Core\Titan_Diagnostics.lua
+Data\Titan_ItemInfo.lua
+Data\Titan_VendorValues.lua
+UI\Titan_ItemVisuals.lua
+UI\Titan_Tooltip.lua
+UI\Titan_DebugIDs.lua
+UI\Titan_Layout.lua
+UI\Titan_ActionBars.lua
+UI\Titan_ActionBarExtras.lua
+UI\Titan_CastBars.lua
+UI\Titan_Chat.lua
+UI\Titan_Social.lua
+UI\Titan_Minimap.lua
+UI\Titan_Auras.lua
+UI\Titan_ObjectiveTracker.lua
+UI\Titan_Durability.lua
+UI\Titan_EditMode.lua
+UI\Titan_UnitFrames.lua
+UI\Titan_BagSort.lua
+UI\Titan_Bags.lua
+UI\Titan_WorldMap.lua
+UI\Titan_Options.lua
+UI\Titan_Automation.lua
+UI\Titan_Merchant.lua
+UI\Titan_SystemMenu.lua
+UI\Titan_Placeholders.lua
